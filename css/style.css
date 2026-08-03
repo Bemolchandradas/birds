@@ -1,0 +1,80 @@
+body{}
+.one{
+  display: inline-flex;
+}
+.two{
+  width: 30vw;
+}
+.boro{
+  font-size: 4vw;
+  color: yellowgreen;
+}
+.two h1{
+  width: 20vw;
+  font-size: 4vw;
+  margin-top: 9vw; 
+}
+.two h1 span{
+  color: yellowgreen;
+}
+.three{
+  width: 30vw;
+  margin-top: 5vw;
+}
+.three img{
+  margin-left: -4vw;
+  width: 30vw;
+  height: 22vw;
+}
+.four{
+  width: 30vw;
+  margin-left: 3vw;
+  margin-top: 2vw;
+}
+.four h1{
+  font-size: 3vw;
+  text-transform: capitalize;
+}
+.pabna{
+  padding: 1vw;
+  width: 22vw;
+  margin-bottom: 2vw;
+  border-radius: .5vw;
+}
+.pab{
+    padding: 1vw;
+  width: 22vw;
+  margin-bottom: 2vw;
+   border-radius: .5vw;
+}
+.na{
+  width: 22vw;
+  padding: .5vw;
+  background: yellowgreen;
+  border: none;
+  font-size: 1.5vw;
+  border-radius: 1vw;
+  margin-bottom: 2vw;
+}
+.no{
+  margin-top: 1vw;
+  margin-left: 6vw;
+  font-size: 1.5vw;
+}
+.shorejaw{
+    margin-left: 4vw;
+  font-size: 1.5vw;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+.river{
+  width: 21vw;
+  padding: .5vw;
+  margin-top: 1vw;
+  border-radius: 1vw;
+}
+.four span{
+  text-transform: capitalize;
+    font-size: 2vw;
+}
+

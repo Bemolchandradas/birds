@@ -1,0 +1,346 @@
+body{}
+.topper{
+    background: black;
+}
+.top{
+    display: inline-flex;
+}
+.top span, .futter span{
+   color: greenyellow;
+    font-size: 2vw;
+    margin-top: 1vw;
+}
+.boro{
+    color: greenyellow;
+    font-size: 2vw;
+    margin-left: 4vw;
+    margin-top: 1vw;
+        
+}
+.top nav{}
+.top nav ul{}
+.top nav ul li{
+    display: inline;
+}
+.top nav ul li a{
+    text-decoration: none;
+    font-size: 2vw;
+    color: white;
+    padding: 1vw;
+}
+.top nav ul li a:hover{
+    background: greenyellow;
+    color: blue;
+    border-radius: 1vw;
+    transition: 1s;
+}
+.shorejaw{
+    margin-left: 18vw;
+}
+
+.top input{
+   margin-top: .3vw;
+    background: none;
+    border: none;
+    font-size: 1.5vw;
+}
+.topp{
+    background: #eee;
+    padding: 0vw 2vw;
+    width: 21vw;
+    height: 2.5vw;
+      border-radius: 3vw;
+      align-items: center;
+    font-size: 1.5vw;
+    margin-left: 3vw;
+} 
+.birds{
+  
+}
+.bird{
+   display: inline-flex;
+    width: 58vw;
+    margin-top: -1vw;
+}
+.bi h1{
+     background: black;
+    color: yellowgreen;
+    margin-top: 0vw;
+    font-size: 5vw;
+    padding-left: 5vw;
+    padding-bottom: 2vw;
+    margin-bottom: 4vw;
+    
+}
+.bi h1 span{
+    color: white;
+}
+.birdd{
+   background: #a6ede6;
+     margin-top: -9vw;
+    height: 20vw;
+}
+.birdd p{
+    padding: 3vw;
+}
+.birdd button{
+    margin-left: 6vw;
+    font-size: 1.2vw;
+    padding: .3vw;
+    border: none;
+    border-radius: 1vw;
+    background: none;
+    box-shadow: .5vw .5vw .1vw silver;
+}
+.birdd h2{
+    padding-left: 3vw;
+}
+.know{
+    background: #0f1010;
+    color: white;
+}
+.knoww img{
+    width: 24vw;
+    height: 45vw;
+}
+.know p{
+    padding: 0vw 3vw;
+    padding-top: 1vw;
+    
+}
+.know h3{
+    font-size: 1.5vw;
+    padding: 2vw;
+}
+.know h2{
+    font-size: 3vw;
+    padding: 2vw;
+    margin-top: -2vw;
+}
+.know h2 span{
+    color: yellowgreen;
+}
+.know input{
+    margin-left: 2.5vw;
+    font-size: 1.2vw;
+    background: none;
+    border: none;
+    
+}
+.pop{
+    background: silver;
+    width: 20vw;
+    margin-left: 5vw;
+    padding: .2vw;
+    border-radius: 3vw;
+}
+.ok{
+    color: blue;
+    font-size: 1.4vw;
+}
+
+.big{}
+.by{}
+.by img{
+    width: 41vw;
+    height: 70vw;
+    margin-left: 57.8vw;
+    margin-top: -70vw;
+}
+.video{
+    background: black;
+    color: white;
+    display: inline-flex;
+    height: 25vw;
+    margin-top: -2vw;
+    
+}
+.one{
+    width: 49.4vw;
+}
+.one h1{
+    font-size: 3.5vw;
+    margin-left: 2vw;
+    padding-top: 1vw; 
+}
+.one h1 span{
+    color: yellowgreen;
+}
+.one p{
+    font-size: 1vw;
+    padding: 0vw 2vw;
+    width: 25vw
+}
+.one iframe{
+    margin-top: -7vw;
+    width: 60vw;
+    height: 40vw;
+    margin-left: -10.3vw;
+}
+
+.cards{
+    background: black;
+    color: white;
+    margin-top: -3vw;
+}
+.card{
+    display: inline-flex;
+}
+.cards h1{
+    font-size: 4vw;
+    margin-left: 2vw;
+     padding-top: 14vw;
+}
+.cards h1 span{
+    color: yellowgreen;
+}
+.cards p{
+    font-size: 1vw;
+    margin-left: 2.5vw;
+    margin-bottom: 3vw;
+   
+}
+.car{
+   width: 24vw;
+    height: 32vw;
+    margin-left: 6.6vw;
+    padding: 0vw;
+    margin-bottom: 35vw;
+   background: #989999;
+}
+.car img{
+    width: 15vw;
+    height: 15vw;
+    margin-left: 4.5vw;
+    margin-top: 4.5vw;
+    
+}
+.okk{
+   background: #989999;
+    margin-top: 3vw;
+     height: 32vw;
+   
+}
+.car h3{
+    text-align: center;
+}
+.car h2{
+    font-size: 2vw;
+    margin-left: 9vw;
+    text-transform: capitalize;
+}
+.car button{
+    margin-left: 9vw;
+    font-size: 1vw;
+    padding: .2vw;
+    background: yellowgreen;
+    border: none;
+    border-radius: 2vw;
+}
+.pabna{
+    background: black;
+    color: white; 
+    margin-top: -3vw;
+    padding-bottom: 5vw;
+}
+
+.cardsone{
+    display: inline-flex;
+    background: black;
+    color: white;
+}
+.pabna h1{
+        font-size: 4vw;
+     text-align: center;
+    padding-top: 1vw;
+}
+.pabna h1 span{
+    color: yellowgreen;
+}
+.pabna p{
+    text-align: center;
+    margin-top: -1vw;
+}
+
+.cardsone{
+    width: 98.73vw;
+}
+.carone img{
+    width: 47vw;
+    height: 50vw;
+    padding: .5vw;
+    margin: .73vw;
+}
+.divided img{
+    width: 22vw;
+    height: 25vw;
+}
+
+.futter{
+    display: inline-flex;
+    background: rgb(97, 99, 97);
+    color: white;
+    width: 99vw;
+}
+.boroo{
+   color: greenyellow;
+    font-size: 2vw;
+    margin-left: 2vw;
+    margin-top: 1vw;
+}
+.end{
+    width: 24.5vw;
+    padding-top: 3vw;
+    margin-left: 3vw;
+    margin-bottom: 2vw;
+}
+.end h1{
+    font-size: 2vw;
+    font-style: italic;
+    text-transform: uppercase;
+    margin-left: 2vw;
+}
+.nd h1{
+    font-size: 2vw;
+    font-style: italic;
+    text-transform: uppercase;
+    margin-left: 0vw;
+    padding-top: 3vw;
+}
+.end h1 button{
+   width: 4vw;
+    font-size: .6vw;
+    background: orange;
+    border: none;
+    margin-left: .5vw;
+     font-style: italic;
+    border-radius: .3vw;
+}
+.end p{
+    font-size: 1.3vw;
+    width: 20vw;
+    text-align: justify;
+    line-height: 2vw;
+    margin-left: 2vw;
+}
+.some{
+   margin-left: 2vw;
+}
+.he{
+   font-size: 1.5vw;
+   
+}
+.she{
+    color: black;
+    font-size: 2vw;
+    
+}
+.sh{
+    color: black;
+    margin-left: w;
+    font-size: 2vw;
+}
+.end h2{
+    font-size: 1.8vw;
+    margin-left: 2vw;
+}
